@@ -33,7 +33,7 @@ Arduino IDE 2
 
 ## How the tests were run
 - Each session is one shower of about 15 minutes, logged at one reading per minute, for 15 to 17 readings.
-- Conditions: **Baseline** = [window closed, fan off]. **Window** = window open. **Fan** = woozoo fan on.
+- Conditions: **Baseline** = window closed and no fan. **Window** = window open. **Fan** = woozoo fan on.
 - The sensor stayed in the same spot and the bathroom has no door.
 - Logging started when the water of the shower was turned on.
 - Sessions were on different days and at different times and other students also use this bathroom.
