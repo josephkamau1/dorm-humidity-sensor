@@ -12,8 +12,8 @@ Humidity was lowest in the window sessions (about 62% on average), then the fan 
 ## Hardware
 | Part | Details |
 |------|---------|
-| Microcontroller | ESP32 dev board (ESP32-D0WD-V3, micro-USB) |
-| Sensor | BME280 module, SHILLEHTEK GY-BME280-3.3 (pre-soldered headers, 3.3V) |
+| Microcontroller | ESP32 dev board |
+| Sensor | BME280 module |
 | Other | Solderless breadboard, ELEGOO Dupont jumper wires, micro-USB data cable |
 
 ## Wiring
@@ -25,7 +25,7 @@ Humidity was lowest in the window sessions (about 62% on average), then the fan 
 | SCL | D22 |
 
 ## Software
-1. Arduino IDE 2
+Arduino IDE 2
 
 ## How I checked the sensor
 - **Temperature:** I compared the sensor's reading to a thermometer. The sensor read 1-2 degrees higher than the thermometer.
