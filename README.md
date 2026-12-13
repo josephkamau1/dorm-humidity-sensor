@@ -26,6 +26,7 @@ Humidity was lowest in the window sessions (about 62% on average), then the fan 
 
 ## Software
 Arduino IDE 2
+ThingSpeak
 
 ## How I checked the sensor
 - **Temperature:** I compared the sensor's reading to a thermometer. The sensor read 1-2 degrees higher than the thermometer.
